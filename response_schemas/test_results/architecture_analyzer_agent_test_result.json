@@ -1,0 +1,36 @@
+{
+  "agent_name": "Architecture Analyzer Agent",
+  "agent_id": "694542fff6d93e181164e632",
+  "test_message": "I want to build a customer support chatbot that answers from our help docs, creates Zendesk tickets, and sends email notifications to customers",
+  "expected_purpose": "analyzer",
+  "timestamp": "2025-12-19T12:21:16.166644",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "agent_count": 2,
+      "agent_types": [
+        "Manager Agent (Orchestrator)",
+        "Specialized Subagent (Customer Support Agent)"
+      ],
+      "kb_count": 1,
+      "kb_purposes": [
+        "Help documentation retrieval for question answering (RAG-enabled)"
+      ],
+      "tools": [
+        "Zendesk API integration (for ticket creation)",
+        "Email API/service (e.g., SendGrid, SMTP, etc.)"
+      ],
+      "estimated_sessions_per_day": 80,
+      "avg_tokens_per_request": 700,
+      "rai_requirements": "Requires robust Retrieval Augmented Interaction for pulling accurate, up-to-date answers from help docs based on user queries. Ensure relevance ranking, hallucination filtering, and source-linking. The architecture should include a RAG pipeline that passes queries and retrieved document chunks to the QA agent.",
+      "architectural_reasoning": "A manager-subagent pattern is optimal. The Manager Agent parses requests and orchestrates workflow\u2014directing queries to the Customer Support Subagent, which leverages a RAG system to answer from help docs. When needed, it also calls tools for Zendesk ticket creation and email notification. The RAG pipeline must interface with the latest version of your documentation store (knowledge base). Only one KB is needed focused on your help docs, but it should be RAG-ready for accurate, context-aware responses. Tool integrations handle workflow actions (ticket creation, emailing). Session volume and token usage estimates account for typical chatbot activity in a mid-sized business support context."
+    },
+    "metadata": {
+      "agent_name": "Architecture Analyzer Agent",
+      "timestamp": "2024-06-09T13:44:48Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"agent_count\": 2,\n    \"agent_types\": [\n      \"Manager Agent (Orchestrator)\",\n      \"Specialized Subagent (Customer Support Agent)\"\n    ],\n    \"kb_count\": 1,\n    \"kb_purposes\": [\n      \"Help documentation retrieval for question answering (RAG-enabled)\"\n    ],\n    \"tools\": [\n      \"Zendesk API integration (for ticket creation)\",\n      \"Email API/service (e.g., SendGrid, SMTP, etc.)\"\n    ],\n    \"estimated_sessions_per_day\": 80,\n    \"avg_tokens_per_request\": 700,\n    \"rai_requirements\": \"Requires robust Retrieval Augmented Interaction for pulling accurate, up-to-date answers from help docs based on user queries. Ensure relevance ranking, hallucination filtering, and source-linking. The architecture should include a RAG pipeline that passes queries and retrieved document chunks to the QA agent.\",\n    \"architectural_reasoning\": \"A manager-subagent pattern is optimal. The Manager Agent parses requests and orchestrates workflow\u2014directing queries to the Customer Support Subagent, which leverages a RAG system to answer from help docs. When needed, it also calls tools for Zendesk ticket creation and email notification. The RAG pipeline must interface with the latest version of your documentation store (knowledge base). Only one KB is needed focused on your help docs, but it should be RAG-ready for accurate, context-aware responses. Tool integrations handle workflow actions (ticket creation, emailing). Session volume and token usage estimates account for typical chatbot activity in a mid-sized business support context.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Architecture Analyzer Agent\",\n    \"timestamp\": \"2024-06-09T13:44:48Z\"\n  }\n}"
+}

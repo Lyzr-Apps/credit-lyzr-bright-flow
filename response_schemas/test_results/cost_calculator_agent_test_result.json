@@ -1,0 +1,57 @@
+{
+  "agent_name": "Cost Calculator Agent",
+  "agent_id": "6945430778787390cded8102",
+  "test_message": "For an architecture with 3 agents, 1 knowledge base, 3 tools, 100 sessions/day, 500 avg input tokens, 1000 avg output tokens, using GPT-4.1",
+  "expected_purpose": "calculator",
+  "timestamp": "2025-12-19T12:21:22.271840",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "component_costs": {
+        "agents": 15.0,
+        "knowledge_bases": 1.0,
+        "tools": 0.3,
+        "sessions": 150.0,
+        "retrievals": 0.0
+      },
+      "token_costs": {
+        "input_tokens": 45.0,
+        "output_tokens": 90.0,
+        "total_token_cost": 135.0
+      },
+      "daily_estimate": 10.1,
+      "monthly_estimate": 303.0,
+      "per_query_cost": 0.101,
+      "cost_breakdown_by_category": [
+        {
+          "category": "agents",
+          "amount": 15.0
+        },
+        {
+          "category": "knowledge_bases",
+          "amount": 1.0
+        },
+        {
+          "category": "tools",
+          "amount": 0.3
+        },
+        {
+          "category": "sessions",
+          "amount": 150.0
+        },
+        {
+          "category": "token_usage",
+          "amount": 135.0
+        }
+      ],
+      "total_monthly_cost": 301.3
+    },
+    "metadata": {
+      "agent_name": "Cost Calculator Agent",
+      "timestamp": "2024-06-11T16:32:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"component_costs\": {\n      \"agents\": 15.00,\n      \"knowledge_bases\": 1.00,\n      \"tools\": 0.30,\n      \"sessions\": 150.00,\n      \"retrievals\": 0.00\n    },\n    \"token_costs\": {\n      \"input_tokens\": 45.00,\n      \"output_tokens\": 90.00,\n      \"total_token_cost\": 135.00\n    },\n    \"daily_estimate\": 10.10,\n    \"monthly_estimate\": 303.00,\n    \"per_query_cost\": 0.101,\n    \"cost_breakdown_by_category\": [\n      {\"category\": \"agents\", \"amount\": 15.00},\n      {\"category\": \"knowledge_bases\", \"amount\": 1.00},\n      {\"category\": \"tools\", \"amount\": 0.30},\n      {\"category\": \"sessions\", \"amount\": 150.00},\n      {\"category\": \"token_usage\", \"amount\": 135.00}\n    ],\n    \"total_monthly_cost\": 301.30\n  },\n  \"metadata\": {\n    \"agent_name\": \"Cost Calculator Agent\",\n    \"timestamp\": \"2024-06-11T16:32:00Z\"\n  }\n}"
+}

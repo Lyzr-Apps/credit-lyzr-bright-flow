@@ -1,0 +1,206 @@
+{
+  "agent_name": "Credit Estimation Coordinator",
+  "agent_id": "6945430fd9c1eef9bdbd3d5a",
+  "agent_purpose": "manager",
+  "description": "Orchestrates architecture analysis and cost calculation workflow, aggregating sub-agent outputs into comprehensive credit estimation responses with architecture recommendations and pricing",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "architecture_recommendation": {
+        "agent_count": "number",
+        "agent_types": [
+          "string"
+        ],
+        "kb_count": "number",
+        "kb_purposes": [
+          "string"
+        ],
+        "tools_needed": [
+          "string"
+        ],
+        "estimated_sessions_per_day": "number",
+        "avg_tokens_per_request": "number",
+        "architectural_reasoning": "string"
+      },
+      "pricing": {
+        "component_costs": {
+          "agents": "number",
+          "knowledge_bases": "number",
+          "tools": "number",
+          "sessions": "number",
+          "retrievals": "number"
+        },
+        "token_costs": {
+          "input_tokens": "number",
+          "output_tokens": "number",
+          "total_token_cost": "number"
+        },
+        "daily_estimate": "number",
+        "monthly_estimate": "number",
+        "per_query_cost": "number",
+        "cost_breakdown_by_category": [
+          {
+            "category": "string",
+            "amount": "number"
+          }
+        ],
+        "total_monthly_cost": "number"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "architecture_recommendation": {
+        "agent_count": 4,
+        "agent_types": [
+          "Manager Agent",
+          "Paper Ingestion Agent",
+          "Insight Extraction Agent",
+          "Summary Generation Agent"
+        ],
+        "kb_count": 2,
+        "kb_purposes": [
+          "Scientific Paper Repository (for RAG): Store and index ingested papers for retrieval and reference.",
+          "Extracted Insights KB: Store structured insights and extracted metadata for reuse and efficient summary generation."
+        ],
+        "tools_needed": [
+          "PDF/Document Parser",
+          "External Paper Databases API (e.g., arXiv, PubMed)",
+          "Citation Management Tool",
+          "Reference Linker",
+          "User Interface (Web or App)",
+          "Database (for structured storage of papers and insights)"
+        ],
+        "estimated_sessions_per_day": 100,
+        "avg_tokens_per_request": 3000,
+        "architectural_reasoning": "For this AI research tool, a manager-subagent pattern is optimal because the workflow consists of distinct, highly specialized tasks that benefit from modularization. The Manager Agent orchestrates the workflow, delegating tasks to subagents: ingestion (for parsing papers and updating the repository), extraction (for deep analysis and identifying key findings, methods, etc.), and summarization (for user-facing output integrating extracted insights and referencing back to sources). Two knowledge bases are recommended: one for storing the full text and metadata of scientific papers (enabling effective retrieval and grounding via RAG), and one for maintaining structured insights for efficient summary and reporting. Integration with parsing tools and scientific databases facilitates automated paper ingestion. Citation and reference linkage are essential for traceability. Estimated session and token numbers reflect high-complexity documents and numerous daily research queries. RAI is critical throughout, ensuring transparent, evidence-based responses that directly reference and ground outputs in the correct paper sections."
+      },
+      "pricing": {
+        "component_costs": {
+          "agents": 20.0,
+          "knowledge_bases": 2.0,
+          "tools": 0.6,
+          "sessions": 150.0,
+          "retrievals": 0.0
+        },
+        "token_costs": {
+          "input_tokens": 270.0,
+          "output_tokens": 540.0,
+          "total_token_cost": 810.0
+        },
+        "daily_estimate": 32.8,
+        "monthly_estimate": 984.0,
+        "per_query_cost": 0.328,
+        "cost_breakdown_by_category": [
+          {
+            "category": "Agents (per session)",
+            "amount": 20.0
+          },
+          {
+            "category": "Knowledge Bases (monthly)",
+            "amount": 2.0
+          },
+          {
+            "category": "Tools/Integrations (monthly)",
+            "amount": 0.6
+          },
+          {
+            "category": "Base Sessions (per session)",
+            "amount": 150.0
+          },
+          {
+            "category": "Token Usage (monthly estimate, GPT-4.1)",
+            "amount": 810.0
+          }
+        ],
+        "total_monthly_cost": 984.0
+      }
+    },
+    "metadata": {
+      "agent_name": "Credit Estimation Coordinator",
+      "timestamp": "2024-06-14T09:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "architecture_recommendation": {
+        "agent_count": 4,
+        "agent_types": [
+          "Manager Agent",
+          "Paper Ingestion Agent",
+          "Insight Extraction Agent",
+          "Summary Generation Agent"
+        ],
+        "kb_count": 2,
+        "kb_purposes": [
+          "Scientific Paper Repository (for RAG): Store and index ingested papers for retrieval and reference.",
+          "Extracted Insights KB: Store structured insights and extracted metadata for reuse and efficient summary generation."
+        ],
+        "tools_needed": [
+          "PDF/Document Parser",
+          "External Paper Databases API (e.g., arXiv, PubMed)",
+          "Citation Management Tool",
+          "Reference Linker",
+          "User Interface (Web or App)",
+          "Database (for structured storage of papers and insights)"
+        ],
+        "estimated_sessions_per_day": 100,
+        "avg_tokens_per_request": 3000,
+        "architectural_reasoning": "For this AI research tool, a manager-subagent pattern is optimal because the workflow consists of distinct, highly specialized tasks that benefit from modularization. The Manager Agent orchestrates the workflow, delegating tasks to subagents: ingestion (for parsing papers and updating the repository), extraction (for deep analysis and identifying key findings, methods, etc.), and summarization (for user-facing output integrating extracted insights and referencing back to sources). Two knowledge bases are recommended: one for storing the full text and metadata of scientific papers (enabling effective retrieval and grounding via RAG), and one for maintaining structured insights for efficient summary and reporting. Integration with parsing tools and scientific databases facilitates automated paper ingestion. Citation and reference linkage are essential for traceability. Estimated session and token numbers reflect high-complexity documents and numerous daily research queries. RAI is critical throughout, ensuring transparent, evidence-based responses that directly reference and ground outputs in the correct paper sections."
+      },
+      "pricing": {
+        "component_costs": {
+          "agents": 20.0,
+          "knowledge_bases": 2.0,
+          "tools": 0.6,
+          "sessions": 150.0,
+          "retrievals": 0.0
+        },
+        "token_costs": {
+          "input_tokens": 270.0,
+          "output_tokens": 540.0,
+          "total_token_cost": 810.0
+        },
+        "daily_estimate": 32.8,
+        "monthly_estimate": 984.0,
+        "per_query_cost": 0.328,
+        "cost_breakdown_by_category": [
+          {
+            "category": "Agents (per session)",
+            "amount": 20.0
+          },
+          {
+            "category": "Knowledge Bases (monthly)",
+            "amount": 2.0
+          },
+          {
+            "category": "Tools/Integrations (monthly)",
+            "amount": 0.6
+          },
+          {
+            "category": "Base Sessions (per session)",
+            "amount": 150.0
+          },
+          {
+            "category": "Token Usage (monthly estimate, GPT-4.1)",
+            "amount": 810.0
+          }
+        ],
+        "total_monthly_cost": 984.0
+      }
+    },
+    "metadata": {
+      "agent_name": "Credit Estimation Coordinator",
+      "timestamp": "2024-06-14T09:00:00Z"
+    }
+  },
+  "test_timestamp": "2025-12-19T12:21:58.259866",
+  "test_passed": true
+}

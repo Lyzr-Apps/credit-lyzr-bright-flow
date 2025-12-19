@@ -1,0 +1,134 @@
+{
+  "agent_name": "Cost Calculator Agent",
+  "agent_id": "6945430778787390cded8102",
+  "agent_purpose": "calculator",
+  "description": "Calculates precise Lyzr platform costs based on architecture specifications, applies pricing rules, and produces itemized cost breakdowns with daily/monthly estimates",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "component_costs": {
+        "agents": "number",
+        "knowledge_bases": "number",
+        "tools": "number",
+        "sessions": "number",
+        "retrievals": "number"
+      },
+      "token_costs": {
+        "input_tokens": "number",
+        "output_tokens": "number",
+        "total_token_cost": "number"
+      },
+      "daily_estimate": "number",
+      "monthly_estimate": "number",
+      "per_query_cost": "number",
+      "cost_breakdown_by_category": [
+        {
+          "category": "string",
+          "amount": "number"
+        }
+      ],
+      "total_monthly_cost": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "component_costs": {
+        "agents": 15.0,
+        "knowledge_bases": 1.0,
+        "tools": 0.3,
+        "sessions": 150.0,
+        "retrievals": 0.0
+      },
+      "token_costs": {
+        "input_tokens": 45.0,
+        "output_tokens": 90.0,
+        "total_token_cost": 135.0
+      },
+      "daily_estimate": 10.1,
+      "monthly_estimate": 303.0,
+      "per_query_cost": 0.101,
+      "cost_breakdown_by_category": [
+        {
+          "category": "agents",
+          "amount": 15.0
+        },
+        {
+          "category": "knowledge_bases",
+          "amount": 1.0
+        },
+        {
+          "category": "tools",
+          "amount": 0.3
+        },
+        {
+          "category": "sessions",
+          "amount": 150.0
+        },
+        {
+          "category": "token_usage",
+          "amount": 135.0
+        }
+      ],
+      "total_monthly_cost": 301.3
+    },
+    "metadata": {
+      "agent_name": "Cost Calculator Agent",
+      "timestamp": "2024-06-11T16:32:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "component_costs": {
+        "agents": 15.0,
+        "knowledge_bases": 1.0,
+        "tools": 0.3,
+        "sessions": 150.0,
+        "retrievals": 0.0
+      },
+      "token_costs": {
+        "input_tokens": 45.0,
+        "output_tokens": 90.0,
+        "total_token_cost": 135.0
+      },
+      "daily_estimate": 10.1,
+      "monthly_estimate": 303.0,
+      "per_query_cost": 0.101,
+      "cost_breakdown_by_category": [
+        {
+          "category": "agents",
+          "amount": 15.0
+        },
+        {
+          "category": "knowledge_bases",
+          "amount": 1.0
+        },
+        {
+          "category": "tools",
+          "amount": 0.3
+        },
+        {
+          "category": "sessions",
+          "amount": 150.0
+        },
+        {
+          "category": "token_usage",
+          "amount": 135.0
+        }
+      ],
+      "total_monthly_cost": 301.3
+    },
+    "metadata": {
+      "agent_name": "Cost Calculator Agent",
+      "timestamp": "2024-06-11T16:32:00Z"
+    }
+  },
+  "test_timestamp": "2025-12-19T12:21:22.272550",
+  "test_passed": true
+}
